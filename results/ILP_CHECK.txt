@@ -1,0 +1,30 @@
+ILP check, nRep=30
+
+MAIN N=110
+  OHA (proposed)               QE 90.325  D95 2.000
+  Per-slot optimum (ILP)       QE 90.365  D95 2.000
+LOAD N=60
+  OHA (proposed)               QE 97.723  D95 1.000
+  Per-slot optimum (ILP)       QE 98.040  D95 1.000
+LOAD N=90
+  OHA (proposed)               QE 97.816  D95 1.000
+  Per-slot optimum (ILP)       QE 97.854  D95 1.000
+LOAD N=110
+  OHA (proposed)               QE 90.316  D95 2.000
+  Per-slot optimum (ILP)       QE 90.362  D95 2.000
+LOAD N=140
+  OHA (proposed)               QE 71.709  D95 2.000
+  Per-slot optimum (ILP)       QE 71.824  D95 2.020
+LOAD N=170
+  OHA (proposed)               QE 59.044  D95 2.000
+  Per-slot optimum (ILP)       QE 59.189  D95 2.000
+
+==== ILP SOLVER STATISTICS (all runs above)
+Slots with no eligible pair (trivial)   : 0
+intlinprog calls                        : 7200
+  exitflag = 1 (proven optimal)         : 7200
+  exitflag = 2/3 (feasible, not proven) : 0
+  exitflag <= 0 (fallback to greedy)    : 0
+  solver errors (fallback to greedy)    : 0
+Distinct exit flags: 1
+Total time 64 s
