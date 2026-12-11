@@ -1,7 +1,7 @@
 # Outage-History-Aware Scheduling for Emergency Service Continuity in Multi-UAV Base Station Networks
 
 Simulation code and results for the ICASTI 2026 paper (manuscript ICASTI2026-CM043) by
-Nada Abodeeb and Ismail Amarimi, Libyan Academy for Postgraduate Studies, Tripoli, Libya.
+Nada Abodeeb and Ismail Almarimi, Libyan Academy for Postgraduate Studies, Tripoli, Libya.
 
 This is a **synthetic system-level Monte Carlo simulation**, not measured 5G NR. The proposed
 scheduler (OHA) is a transparent greedy heuristic, not a learning method.
@@ -11,10 +11,12 @@ scheduler (OHA) is a transparent greedy heuristic, not a learning method.
 | File | Content |
 |---|---|
 | `UAV_Conference_V6_PaperRun.m` | Original experiments (7 policies; load, emergency-share, failure and age-weight sweeps) |
-| `UAV_Conference_V7_Revision.m` | Revision experiments: PF, AoI Max-Weight, per-slot ILP optimum, ablations A–D, failure-aware switching, reassociation-loss, window, interference, demand, term and reserve sweeps |
+| `UAV_Conference_V7_Revision.m` | Revision experiments: PF, AoI Max-Weight, per-slot ILP benchmark, ablations A–D, failure-aware switching, reassociation-loss, window, interference, demand, term and reserve sweeps |
 | `results/RESULTS_V6.txt` | Output of V6 (30 seeds) |
 | `results/RESULTS_V7.txt` | Output of V7 (30 seeds) |
 | `results/Main_TimeSeries_EmergencyQoS.csv` | Per-slot emergency satisfaction, main scenario |
+| `UAV_V7_ILP_Check.m` | Audit run (same seeds as V7): logs the `intlinprog` exit flag of every per-slot ILP solve in the main scenario and load sweep |
+| `results/ILP_CHECK.txt` | Output of the audit run: number of solver calls, proven-optimal solves and greedy fallbacks |
 | `UAV_Paper_Figures_V7.m` | Draws Figs. 1–6 of the paper from the V7 result files |
 | `figures/` | Figs. 1–6 as produced by `UAV_Paper_Figures_V7.m` |
 
